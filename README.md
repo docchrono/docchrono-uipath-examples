@@ -6,6 +6,15 @@ No OpenAI, Anthropic, or other cloud AI key is required. Documents remain on the
 
 > This is an integration example, not a legal, compliance, investigative, or factual decision system. Treat every extracted item as a candidate finding and retain a qualified human reviewer for consequential use.
 
+> **Version scope** — This example pins DocChrono 0.1.0, an alpha release.
+> The [reviewed contract walkthrough](https://github.com/docchrono/docchrono/tree/812a11a1af706e93a26dce20275fe2f4ee8f7107/examples/contract-review)
+> uses a [separate development checkout](https://github.com/docchrono/docchrono/pull/9).
+> [Browse the examples](https://github.com/docchrono#examples).
+
+The bridge and expected results use the 0.1.0 case schema. Keep the Python environment
+separate from the development workbench. Verify the Windows workflow in UiPath Studio
+before deployment. Passing Python and static XAML checks only covers part of that path.
+
 ## What you get
 
 | # | UiPath workflow | Bridge command | Business outcome |
@@ -215,7 +224,9 @@ Expected order:
 2. March 5 — Invoice #700 approval.
 3. March 6 — Invoice #701 approval.
 4. March 7 — Payment #982 payment.
-5. March 7 at 10:15 -06:00 — email sent.
+5. March 7 at 10:15 -06:00 — `Email Sent`, a historical label derived from address headers.
+
+Treat the fifth row as a message header observation. Check transport or receipt separately.
 
 Undated events, when present, follow the dated sequence and carry `date: null` plus `date_status: "undated"`. The fixed corpus has none, so `undated_count` is `0`. Read the [example 2 guide](docs/examples/02-export-timeline.md).
 

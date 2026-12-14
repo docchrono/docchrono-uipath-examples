@@ -70,7 +70,9 @@ The fixed corpus deliberately has zero undated events. `includes_undated: true` 
 | 4 | `2026-03-07` | `TRANSACTION` | Paid: Payment #982 | `04_payment_notice.eml` |
 | 5 | `2026-03-07T10:15:00-06:00` | `COMMUNICATION` | Email Sent | `04_payment_notice.eml` |
 
-The negated March 4 authorization statement is retained as a claim but is not converted into an affirmative event. A chronology is therefore not a list of every sentence or date mention.
+The `Email Sent` row is the label produced by the 0.1.0 header rules. These fields alone
+cannot establish delivery, receipt or reading. The March 4 authorization denial stays
+available as a claim and creates no affirmative event. Inspect the claims alongside the timeline.
 
 ## Event record anatomy
 
